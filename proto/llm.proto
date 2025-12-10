@@ -1,0 +1,14 @@
+syntax = "proto3";
+package llm;
+
+service LLM {
+    rpc Generate(LLMRequest) returns (LLMResponse) {}
+}
+
+message LLMRequest {
+    string prompt = 1;
+}
+
+message LLMResponse {
+    string response = 1;
+}
